@@ -53,28 +53,6 @@
 
 ---
 
-### 📊 GitHub & Coding Analytics
-
-<div align="center">
-
-  <!-- Vercel: GitHub Stats & Top Languages -->
-  <img src="https://github-readme-stats.vercel.app/api?username=HooDeeGai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HooDeeGai&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-  <br/><br/>
-
-  <!-- Vercel: GitHub Streak Stats -->
-  <img src="https://streak-stats.demolab.com?user=HooDeeGai&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-  <br/><br/>
-
-  <!-- Dynamic Contribution Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HooDeeGai&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
-
-</div>
-
----
-
 ### 💭 Daily Dev Quote
 
 <div align="center">
