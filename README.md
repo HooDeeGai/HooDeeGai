@@ -1,6 +1,6 @@
 <div align="center">
 
-  # Hi there, I'm Wilhelm Hanz Labao 👋
+  # Hi there, I'm HooDeeGai 👋
   ### Aspiring Full-Stack Developer & Machine Learning Enthusiast
 
   <p align="center">
