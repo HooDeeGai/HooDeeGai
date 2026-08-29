@@ -58,13 +58,13 @@
 <div align="center">
 
   <!-- Vercel: GitHub Stats & Top Languages -->
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=HooDeeGai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HooDeeGai&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=HooDeeGai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HooDeeGai&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
   <br/><br/>
 
   <!-- Vercel: GitHub Streak Stats -->
-  <img height="165em" src="https://streak-stats.demolab.com?user=HooDeeGai&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=HooDeeGai&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
   <br/><br/>
 
